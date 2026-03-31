@@ -1,0 +1,35 @@
+{
+  "name": "web-scraper-assessment",
+  "version": "1.0.0",
+  "description": "Web scraper for Amazon and Walmart products using TypeScript and Playwright",
+  "main": "dist/scraper.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/scraper.js",
+    "dev": "ts-node src/scraper.ts",
+    "demo": "ts-node src/demo.ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "web-scraper",
+    "playwright",
+    "typescript",
+    "amazon",
+    "walmart"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.10.6",
+    "@types/jest": "^29.5.11",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1"
+  }
+}
